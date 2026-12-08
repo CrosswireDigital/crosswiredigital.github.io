@@ -234,3 +234,21 @@ dd { margin: 0; font-size: 0.98rem; }
   .logo-small .logo-mark { height: 28px; }
   .hero-logo { width: min(100%, 240px); margin-bottom: 22px; }
 }
+
+/* About the Developer */
+.dev-intro { max-width: 52em; }
+.cap-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 40px;
+}
+.cap-card h3 { font-size: 1.15rem; }
+.cap-list { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
+.cap-list li {
+  position: relative; padding-left: 24px; color: var(--muted); font-size: 0.97rem; line-height: 1.55;
+}
+.cap-list li::before {
+  content: ""; position: absolute; left: 0; top: 0.5em;
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--accent-soft); border: 2px solid var(--accent);
+}
+@media (max-width: 960px) { .cap-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .cap-grid { grid-template-columns: 1fr; } }
