@@ -223,3 +223,14 @@ dd { margin: 0; font-size: 0.98rem; }
   .facts dl div, .spec dl div { grid-template-columns: 1fr; gap: 2px; }
   .privacy-box { grid-template-columns: 1fr; padding: 26px 22px; }
 }
+
+/* Signal Pulse logo */
+.logo { align-items: center; }
+.logo-mark { display: block; width: auto; height: 40px; margin-right: 4px; }
+.logo-small .logo-mark { height: 32px; }
+.hero-logo { display: block; width: min(100%, 300px); height: auto; margin: 0 0 28px -6px; }
+@media (max-width: 600px) {
+  .logo-mark { height: 34px; }
+  .logo-small .logo-mark { height: 28px; }
+  .hero-logo { width: min(100%, 240px); margin-bottom: 22px; }
+}
