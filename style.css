@@ -349,3 +349,17 @@ dd { margin: 0; font-size: 0.98rem; }
 .policy-card p { margin: 0; color: var(--muted); font-size: 0.97rem; }
 .policy-card .url { display: block; margin-top: 8px; font-family: var(--mono); font-size: 0.82rem; color: var(--accent); word-break: break-all; }
 @media (max-width: 600px) { .doc { padding-top: 36px; } .doc td:first-child { white-space: normal; } }
+
+/* ===== Sales draft: store lines, About box, pillars, CTAs ===== */
+.store-line { display: flex; flex-wrap: wrap; gap: 8px; margin: -14px 0 26px; }
+.store-note { margin: 12px 0 0; font-size: 0.9rem; color: var(--muted); }
+.about-name { margin: 0 0 10px; font-size: 1.2rem; font-weight: 700; }
+.about-dev { margin: 0 0 16px; color: var(--muted); font-size: 0.97rem; }
+.facts dd a { word-break: break-all; }
+.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 32px; }
+.pillar { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: var(--radius); padding: 22px 22px; }
+.pillar h3 { font-size: 1.1rem; }
+.pillar p { margin: 8px 0 0; color: var(--muted); font-size: 0.97rem; }
+.contact-cta { margin: 26px 0 0; }
+.contact .email { margin-top: 16px; }
+@media (max-width: 960px) { .pillars { grid-template-columns: 1fr; } }
